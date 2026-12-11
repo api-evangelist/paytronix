@@ -97,7 +97,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Paytronix Agentic Access](https://apis.io/agentic-access/paytronix/paytronix-agentic-access/)
 
-#### JSON Schema (45)
+#### JSON Schema (72)
 
 The data models the API reads and writes.
 
@@ -112,21 +112,21 @@ The data models the API reads and writes.
 - [OrderItem](https://apis.io/schemas/paytronix/online-ordering-api-order-item/)
 - [Restaurant](https://apis.io/schemas/paytronix/online-ordering-api-restaurant/)
 - [RestaurantSearchResults](https://apis.io/schemas/paytronix/online-ordering-api-restaurant-search-results/)
-- [AccountInformationReply](https://apis.io/schemas/paytronix/server-api-account-information-reply/)
-- [AccountQueryReply](https://apis.io/schemas/paytronix/server-api-account-query-reply/)
-- [AccountQueryRequest](https://apis.io/schemas/paytronix/server-api-account-query-request/)
-- [ActivateAndRegisterRequest](https://apis.io/schemas/paytronix/server-api-activate-and-register-request/)
-- [AddRedeemReply](https://apis.io/schemas/paytronix/server-api-add-redeem-reply/)
-- [AddRedeemRequest](https://apis.io/schemas/paytronix/server-api-add-redeem-request/)
-- [Address](https://apis.io/schemas/paytronix/server-api-address/)
-- [CardInfo](https://apis.io/schemas/paytronix/server-api-card-info/)
-- [ChangeCardStatusRequest](https://apis.io/schemas/paytronix/server-api-change-card-status-request/)
-- [ChargeResponse](https://apis.io/schemas/paytronix/server-api-charge-response/)
-- [Check](https://apis.io/schemas/paytronix/server-api-check/)
-- [ComputeRewardsReply](https://apis.io/schemas/paytronix/server-api-compute-rewards-reply/)
-- [ComputeRewardsRequest](https://apis.io/schemas/paytronix/server-api-compute-rewards-request/)
-- [CreateAndRegisterRequest](https://apis.io/schemas/paytronix/server-api-create-and-register-request/)
-- …and 20 more published on APIs.io
+- [AccountQueryReply](https://apis.io/schemas/paytronix/paytronix-account-query-reply/)
+- [AccountQueryRequest](https://apis.io/schemas/paytronix/paytronix-account-query-request/)
+- [ActivateAndRegisterRequest](https://apis.io/schemas/paytronix/paytronix-activate-and-register-request/)
+- [AddRedeemReply](https://apis.io/schemas/paytronix/paytronix-add-redeem-reply/)
+- [AddRedeemRequest](https://apis.io/schemas/paytronix/paytronix-add-redeem-request/)
+- [ChargeResponse](https://apis.io/schemas/paytronix/paytronix-charge-response/)
+- [ComputeRewardsReply](https://apis.io/schemas/paytronix/paytronix-compute-rewards-reply/)
+- [ComputeRewardsRequest](https://apis.io/schemas/paytronix/paytronix-compute-rewards-request/)
+- [CreateAndRegisterRequest](https://apis.io/schemas/paytronix/paytronix-create-and-register-request/)
+- [EnrollmentConfigReply](https://apis.io/schemas/paytronix/paytronix-enrollment-config-reply/)
+- [EnrollmentReply](https://apis.io/schemas/paytronix/paytronix-enrollment-reply/)
+- [GiftBalanceRequest](https://apis.io/schemas/paytronix/paytronix-gift-balance-request/)
+- [GiftRedeemRequest](https://apis.io/schemas/paytronix/paytronix-gift-redeem-request/)
+- [GiftReply](https://apis.io/schemas/paytronix/paytronix-gift-reply/)
+- …and 47 more published on APIs.io
 
 #### JSON Structure (45)
 
@@ -159,10 +159,11 @@ Data models expressed in JSON Structure.
 - [Server Api Create And Register Request Structure](https://apis.io/json-structure/paytronix/server-api-create-and-register-request-structure/)
 - …and 20 more published on APIs.io
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Paytronix Context](https://apis.io/jsonld/paytronix/paytronix-context/)
 - [Paytronix Online Ordering Api Context](https://apis.io/jsonld/paytronix/paytronix-online-ordering-api-context/)
 - [Paytronix Server Api Context](https://apis.io/jsonld/paytronix/paytronix-server-api-context/)
 
@@ -222,11 +223,12 @@ Postman and Open Collection request collections.
 - [Paytronix Online Ordering Check Store API](https://apis.io/collections/paytronix/open-paytronix-store-api/)
 - [Paytronix Online Ordering Check Transaction API](https://apis.io/collections/paytronix/open-paytronix-transaction-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Paytronix — jsonschema rules](https://apis.io/rules/paytronix/paytronix-jsonschema-spectral-rules/)
+- [Paytronix API Rules](https://apis.io/rules/paytronix/paytronix-rules/)
 - [Paytronix API Rules](https://apis.io/rules/paytronix/paytronix-spectral-rules/)
 
 #### Security (2)
@@ -264,22 +266,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.paytronix.com/pricing/)
 - [Support](https://www.paytronix.com/support/)
 - [Blog](https://www.paytronix.com/blog)
+- [Terms of service](https://www.paytronix.com/terms-and-conditions/)
+- [Privacy policy](https://www.paytronix.com/privacy-policy/)
 - [GitHub](https://github.com/paytronix)
 
 ## API Evangelist rating
 
-**Kin Score 30.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 29.7 |
+| Discoverability | 78.6 |
+| Contract quality | 33.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -302,8 +306,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paytronix/](https://apis.io/providers/paytronix/).
 
